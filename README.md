@@ -20,14 +20,14 @@
 
 **DiaMemo Free（多妙加密日记本）** 是一款注重隐私的本地加密日记应用：没有账号、没有云端、没有追踪，所有文字与图片只加密保存在你的电脑里。
 
-界面采用纸感米白 + 深墨蓝 + 金色点缀的扁平化设计，支持中文 / English 双语，内置图文内联编辑、标签、时间轴、定时提醒、专注模式与加密备份，让你可以安静地写作、放心地保存。
+界面采用纸感米白 + 深墨蓝 + 金色点缀的扁平化设计，支持中文 / English 双语，内置常用备忘、图文内联编辑、标签、时间轴、定时提醒、专注模式与加密备份，让你可以安静地写作、放心地保存。
 
 ## 功能特性
 
 - **AES-256 本地加密**：日记标题、正文、标签、提醒备注与图片全部加密存储在本机；密码只存在于你的记忆里。
 - **图文内联编辑**：直接在正文中粘贴或拖拽插入图片，与文字混排；在正文中按 `Backspace` 即可删除图片，并同步清理本地图片文件。
 - **列表 / 时间轴 / 标签**：按月份分组的列表、树形时间轴、带占比条的标签视图，支持标签筛选与全局搜索。
-- **常用备忘**：侧栏底部常驻入口，随手记录账号、网址、提示词等常用信息，与普通日记一样自动保存并加密。
+- **常用备忘**：入口常驻左侧导航栏下方，随手记录账号、网址、提示词等常用信息，与普通日记一样自动保存并加密。
 - **定时提醒**：为任意一篇日记设定提醒时间与备注，到点提醒；关闭应用期间到期的提醒会在下次启动时补发。
 - **专注模式**：全屏独立写作窗口，隐藏一切干扰，只留下标题与正文。
 - **界面设置**：字号、行距、字间距实时预览，支持一键切换界面语言。
@@ -57,27 +57,35 @@
     <td align="center">标签视图：标签占比一目了然</td>
   </tr>
   <tr>
+    <td width="50%"><img src="screenshots/zh/08-tags-filter.png" alt="标签筛选"></td>
     <td width="50%"><img src="screenshots/zh/09-memo.png" alt="常用备忘"></td>
+  </tr>
+  <tr>
+    <td align="center">标签筛选：点选标签，即时过滤</td>
+    <td align="center">常用备忘：入口常驻左侧导航栏下方，随手记常用信息</td>
+  </tr>
+  <tr>
     <td width="50%"><img src="screenshots/zh/10-reminder.png" alt="定时提醒"></td>
-  </tr>
-  <tr>
-    <td align="center">常用备忘：常驻侧栏的随手记</td>
-    <td align="center">定时提醒：为日记设定提醒时间与备注</td>
-  </tr>
-  <tr>
     <td width="50%"><img src="screenshots/zh/11-focus.png" alt="专注模式"></td>
-    <td width="50%"><img src="screenshots/zh/12-settings.png" alt="设置菜单"></td>
   </tr>
   <tr>
+    <td align="center">定时提醒：为日记设定提醒时间与备注</td>
     <td align="center">专注模式：全屏沉浸写作</td>
-    <td align="center">设置菜单：界面、专注、安全、备份一站管理</td>
   </tr>
   <tr>
+    <td width="50%"><img src="screenshots/zh/12-settings.png" alt="设置菜单"></td>
     <td width="50%"><img src="screenshots/zh/13-ui-settings.png" alt="界面设置"></td>
+  </tr>
+  <tr>
+    <td align="center">设置菜单：界面、专注、安全、备份一站管理</td>
+    <td align="center">界面设置：字号 / 行距 / 字间距 / 语言</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/zh/14-security.png" alt="安全设置"></td>
     <td width="50%"><img src="screenshots/zh/15-backup.png" alt="数据备份"></td>
   </tr>
   <tr>
-    <td align="center">界面设置：字号 / 行距 / 字间距 / 语言</td>
+    <td align="center">安全设置：进入密码与自动锁定</td>
     <td align="center">数据备份：加密导出为单文件</td>
   </tr>
   <tr>
@@ -119,11 +127,27 @@
   </tr>
   <tr>
     <td width="50%"><img src="screenshots/en/06-timeline.png" alt="Timeline"></td>
+    <td width="50%"><img src="screenshots/en/07-tags.png" alt="Tags"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/en/08-tags-filter.png" alt="Tag filter"></td>
     <td width="50%"><img src="screenshots/en/09-memo.png" alt="Quick Notes"></td>
   </tr>
   <tr>
     <td width="50%"><img src="screenshots/en/10-reminder.png" alt="Scheduled Reminder"></td>
+    <td width="50%"><img src="screenshots/en/11-focus.png" alt="Focus Mode"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/en/12-settings.png" alt="Settings"></td>
     <td width="50%"><img src="screenshots/en/13-ui-settings.png" alt="UI Settings"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/en/14-security.png" alt="Security"></td>
+    <td width="50%"><img src="screenshots/en/15-backup.png" alt="Backup"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/en/16-about.png" alt="About"></td>
+    <td width="50%"><img src="screenshots/en/17-search.png" alt="Search"></td>
   </tr>
 </table>
 
@@ -162,7 +186,7 @@ More English screenshots: [`screenshots/en`](screenshots/en)（17 张）
 ## v1.4.2 更新亮点
 
 - 全新扁平化界面：侧栏与主区域融为一体，列表按月分组、树形时间轴、标签占比条
-- 新增「常用备忘」：侧栏底部常驻入口，随手记录常用信息
+- 新增「常用备忘」：入口常驻左侧导航栏下方，随手记录常用信息
 - 精简安装包体积、优化启动速度
 
 ## 数据与隐私
@@ -178,7 +202,7 @@ More English screenshots: [`screenshots/en`](screenshots/en)（17 张）
 - **AES-256 local encryption** for entries, tags, reminder notes and images
 - **Inline images**: paste or drop images right into your entry; press `Backspace` to remove them (the local file is cleaned up too)
 - **List, timeline and tag views**, with tag filtering and full-text search
-- **Quick Notes**: a pinned scratchpad in the sidebar, saved and encrypted like any entry
+- **Quick Notes**: a pinned scratchpad at the bottom of the left sidebar, saved and encrypted like any entry
 - **Scheduled reminders**, **Focus Mode**, **UI settings** (font size, line height, letter spacing, language)
 - **Encrypted backup & restore** (`.azb`, optional media)
 - Chinese / English UI
