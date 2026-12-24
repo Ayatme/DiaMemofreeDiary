@@ -42,27 +42,27 @@
 <table>
   <tr>
     <td width="50%"><img src="screenshots/zh/04-list.png" alt="列表与编辑"></td>
-    <td width="50%"><img src="screenshots/zh/05-editor-image.png" alt="正文内联图片"></td>
-  </tr>
-  <tr>
-    <td align="center">列表与编辑：按月分组，选中即写</td>
-    <td align="center">正文内联图片：图文并茂，退格即可删除</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="screenshots/zh/06-timeline.png" alt="时间轴"></td>
-    <td width="50%"><img src="screenshots/zh/07-tags.png" alt="标签视图"></td>
-  </tr>
-  <tr>
-    <td align="center">时间轴：按年 / 月 / 日展开</td>
-    <td align="center">标签视图：标签占比一目了然</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="screenshots/zh/08-tags-filter.png" alt="标签筛选"></td>
     <td width="50%"><img src="screenshots/zh/09-memo.png" alt="常用备忘"></td>
   </tr>
   <tr>
-    <td align="center">标签筛选：点选标签，即时过滤</td>
+    <td align="center">列表与编辑：按月分组，选中即写</td>
     <td align="center">常用备忘：入口常驻左侧导航栏下方，随手记常用信息</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/zh/05-editor-image.png" alt="正文内联图片"></td>
+    <td width="50%"><img src="screenshots/zh/06-timeline.png" alt="时间轴"></td>
+  </tr>
+  <tr>
+    <td align="center">正文内联图片：图文并茂，退格即可删除</td>
+    <td align="center">时间轴：按年 / 月 / 日展开</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/zh/07-tags.png" alt="标签视图"></td>
+    <td width="50%"><img src="screenshots/zh/08-tags-filter.png" alt="标签筛选"></td>
+  </tr>
+  <tr>
+    <td align="center">标签视图：标签占比一目了然</td>
+    <td align="center">标签筛选：点选标签，即时过滤</td>
   </tr>
   <tr>
     <td width="50%"><img src="screenshots/zh/10-reminder.png" alt="定时提醒"></td>
@@ -123,15 +123,15 @@
 <table>
   <tr>
     <td width="50%"><img src="screenshots/en/04-list.png" alt="List & Editor"></td>
-    <td width="50%"><img src="screenshots/en/05-editor-image.png" alt="Inline images"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="screenshots/en/06-timeline.png" alt="Timeline"></td>
-    <td width="50%"><img src="screenshots/en/07-tags.png" alt="Tags"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="screenshots/en/08-tags-filter.png" alt="Tag filter"></td>
     <td width="50%"><img src="screenshots/en/09-memo.png" alt="Quick Notes"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/en/05-editor-image.png" alt="Inline images"></td>
+    <td width="50%"><img src="screenshots/en/06-timeline.png" alt="Timeline"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/en/07-tags.png" alt="Tags"></td>
+    <td width="50%"><img src="screenshots/en/08-tags-filter.png" alt="Tag filter"></td>
   </tr>
   <tr>
     <td width="50%"><img src="screenshots/en/10-reminder.png" alt="Scheduled Reminder"></td>
