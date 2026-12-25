@@ -109,7 +109,7 @@
   <tr>
     <td align="center">创建加密数据库</td>
     <td align="center">输入密码解锁</td>
-    <td align="center">空状态：彩色羽毛笔插画</td>
+    <td align="center">空状态：羽毛笔素描插画</td>
   </tr>
 </table>
 
